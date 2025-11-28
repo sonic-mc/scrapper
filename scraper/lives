@@ -1,0 +1,14 @@
+# Create and activate virtualenv (optional but recommended)
+python3 -m venv venv
+source venv/bin/activate  # Windows: venv\Scripts\activate
+
+# Install dependencies
+pip install playwright
+
+# Install browser binaries
+playwright install
+
+# Run the scraper
+python scraper/scrape_jobs.py > storage/app/jobs_raw.json
+# or just:
+python scraper/scrape_jobs.py
